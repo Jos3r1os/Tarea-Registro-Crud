@@ -19,5 +19,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "practica1"
+rootProject.name = "tareaCrud"
 include(":app")
